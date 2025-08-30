@@ -1,0 +1,261 @@
+
+        import * as Framer from "framer";
+import * as React from "react";
+import { createPortal } from "react-dom";
+import * as ReactDOM from "react-dom/client";
+
+        const routes = {augiA20Il: {elements: {NLeGw8MPS: "our-track-record", WrNmggvJZ: "nav-trigger"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/yvWP2kDvTI0GIZwSSvr8/c4RodUO5634RawzwIRVM/augiA20Il.js")), path: "/"}, fk4swg0jO: {elements: {eMzbBwJ3V: "configurable", p0S0HmY63: "nav-trigger"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/R40oY19XkbFq5ZY5NMc2/R9rvisSAiXBogCB1wKlv/fk4swg0jO.js")), path: "/products"}, M2lmZa5X9: {elements: {iOR8zry7Y: "tech-in-action", mnBPWwjML: "imprint-core", vSlMIXd1C: "nav-trigger"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/4GpIXBoobq5SmaCkKovM/PaYBMTCEMZXWYDzoHKA6/M2lmZa5X9.js")), path: "/technology"}, Mly42CMEw: {elements: {ECgDW8qnT: "card-1", F6LweTtwm: "card-4", Q2a5IAzEm: "nav-trigger", smhvM24Mi: "card-2", wnCJP1mAY: "card-3"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/bAifVWuHIAPG1BK4A0BA/FiIFMsC2N0l0fEhLHG3f/Mly42CMEw.js")), path: "/careers"}, BOBuugGJo: {elements: {AwBPT2pBM: "card-6", cTh5uPfnI: "nav-trigger", fqSMCzW9Z: "card-8", g0UfWb2q_: "card-out", g3W74APaD: "card-3", iYbqN2Gl4: "card-1", K7L7VYWBy: "card-2", L1tkIokhX: "card-5", NOlJXagKP: "scroll-section-out", Tl_hKd13B: "card-9", Um16YABzY: "card-10", w90i_crRc: "card-11", YJq7HpZgx: "card-7", zBxL5s3iS: "card-4"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/v8BSAMTVQkAlXnQPkOoh/jVOnBf5ukIdGm5pNrR1Y/BOBuugGJo.js")), path: "/partners"}, iWaxsS9CE: {elements: {aDM5E4H8X: "scroll-section-out", BdguOM814: "card-3", Cv5qdUvsV: "card-7", FfRfGVXTZ: "card-1", fknacWSqV: "card-6", laPUlEgzP: "card-out", LWNmB4Sy3: "card-2", MikoybuBI: "nav-trigger", SagGcFCQg: "card-8", WfPRoazTg: "card-5", Y7S6AyH01: "card-4"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/TpE0QgL0cejOzemzjN7e/Bl1FNhEcrTiR9TSFBqVx/iWaxsS9CE.js")), path: "/programs"}, vUZFC1GLi: {elements: {hwLgbMDbT: "news-and-press", yrTIkHGjQ: "nav-trigger"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/afnJcyYAChZcSz1lv3hN/j2NDdrGgEAiTiSL5JbPb/vUZFC1GLi.js")), path: "/about"}, oS4CGRLUS: {elements: {RMYRqjBye: "nav-trigger"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/7bIHrIREy5Jrg7SWBNXP/pcxE9Q6BncLjiNC9uPBO/oS4CGRLUS.js")), path: "/support"}, QlkeKcon2: {elements: {}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/pa2IV7twgIzA1xZHEZ4W/WDKlOHFu8JSWSh8DfFB9/QlkeKcon2.js")), path: "/404"}, vHUjl3EiZ: {elements: {}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/DQw0UVOIVRre8tbgMG8a/7oaJFpifkB4vLl0zKAQB/vHUjl3EiZ.js")), path: "/partner-logos"}, a3EjbKsJV: {collectionId: "cYkZwu5SI", elements: {dmvZbY48g: "nav-trigger", PJefFlwYD: "nav-animate-out"}, page: Framer.lazy(() => import("https://framerusercontent.com/modules/umXWH1gToSqyT00omCMb/GuuUegxyRZBvob0BpydC/a3EjbKsJV.js")), path: "/partners/:Antj6lJ52"}}
+
+        const locales = [{code: "en-US", id: "default", name: "English", slug: ""}]
+        const collectionUtils = {cYkZwu5SI: async () => (await import("https://framerusercontent.com/modules/4XLOOu1MbPHrh8xLl4AA/A0jKjGTtY2jk8l5q1qp1/cYkZwu5SI.js"))?.["utils"]}
+        const framerSiteId = "29c23ef24b51d01475f4b918c832179892cbe11f44596016b1c57788e9df8413"
+        
+
+        export async function getPageRoot({ routeId, pathVariables, localeId }) {
+            const rootPreload = routes[routeId].page.preload()
+
+            const content = React.createElement(
+                Framer.PageRoot,
+                {
+                    isWebsite: true,
+                    routeId,
+                    pathVariables,
+                    routes,
+                    collectionUtils,
+                    framerSiteId,
+                    notFoundPage: Framer.lazy(() => import("https://framerusercontent.com/modules/pa2IV7twgIzA1xZHEZ4W/WDKlOHFu8JSWSh8DfFB9/QlkeKcon2.js")),
+                    isReducedMotion: true,
+                    localeId,
+                    locales,
+                    preserveQueryParams: true,
+                    siteCanonicalURL: "https://imprint.co",
+                    EditorBar: 
+            typeof window !== "undefined" ? (() => {
+                const isBot = /bot|-google|google-|yandex|ia_archiver|crawl|spider/iu.test(navigator.userAgent)
+                if (isBot) {
+                    console.log("[Framer Editor Bar] Unavailable because navigator is bot")
+                    return
+                }
+
+                return Framer.lazy(async () => {
+                    const dependencies = {
+                        __version: 2,
+                        framer: {
+                            useCurrentRoute: Framer.useCurrentRoute,
+                            useLocaleInfo: Framer.useLocaleInfo,
+                            useRouter: Framer.useRouter,
+                        },
+                        react: {
+                            createElement: React.createElement,
+                            Fragment: React.Fragment,
+                            memo: React.memo,
+                            useCallback: React.useCallback,
+                            useEffect: React.useEffect,
+                            useRef: React.useRef,
+                            useState: React.useState,
+                        },
+                        "react-dom": { createPortal },
+                    }
+
+                    window.__framer_editorBarDependencies = dependencies
+
+                    const { createEditorBar } = await import("https://framer.com/edit/init.mjs")
+                    return {
+                        default: createEditorBar(),
+                    }
+                })
+            })() : undefined
+        ,
+                    
+                }
+            )
+
+            const contentWithFeaturesContext = React.createElement(
+                Framer.LibraryFeaturesProvider,
+                {
+                    children: content,
+                    value: {editorBarDisableFrameAncestorsSecurity: false, motionDivToDiv: false, motionDivToDivBackgroundImage: true, pauseOffscreen: true, replaceNestedLinks: true, synchronousNavigationOnDesktop: false, yieldOnTap: false}
+                }
+            )
+
+            const contentWithGracefullyDegradingErrorBoundary = React.createElement(Framer.GracefullyDegradingErrorBoundary, {
+                children: contentWithFeaturesContext
+            })
+
+            const effect = {enter: {opacity: 0, rotate: 0, rotate3d: false, rotateX: 0, rotateY: 0, scale: 1, transition: {damping: 30, delay: 0, duration: 0.6, ease: [0.7, 0, 0.17, 1], mass: 1, stiffness: 400, type: "tween"}, x: "0px", y: "0px"}, exit: {opacity: 0, rotate: 0, rotate3d: false, rotateX: 0, rotateY: 0, scale: 1, transition: {damping: 30, delay: 0, duration: 0.6, ease: [0.7, 0, 0.17, 1], mass: 1, stiffness: 400, type: "tween"}, x: "0px", y: "0px"}}
+const effect1 = {enter: {opacity: 0, rotate: 0, rotate3d: false, rotateX: 0, rotateY: 0, scale: 1, transition: {damping: 30, delay: 0, duration: 0.2, ease: [0.27, 0, 0.51, 1], mass: 1, stiffness: 400, type: "tween"}, x: "0px", y: "0px"}, exit: {opacity: 0, rotate: 0, rotate3d: false, rotateX: 0, rotateY: 0, scale: 1, transition: {damping: 30, delay: 0, duration: 0.2, ease: [0.27, 0, 0.51, 1], mass: 1, stiffness: 400, type: "tween"}, x: "0px", y: "0px"}}
+            const page = React.createElement(Framer.PageEffectsProvider, {
+                children: contentWithGracefullyDegradingErrorBoundary,
+                value: {global: {enter: {opacity: 0, rotate: 0, rotate3d: false, rotateX: 0, rotateY: 0, scale: 1, transition: {damping: 30, delay: 0, duration: 0.6, ease: [0.7, 0, 0.17, 1], mass: 1, stiffness: 400, type: "tween"}, x: "0px", y: "0px"}, exit: {opacity: 0, rotate: 0, rotate3d: false, rotateX: 0, rotateY: 0, scale: 1, transition: {damping: 30, delay: 0, duration: 0.6, ease: [0.7, 0, 0.17, 1], mass: 1, stiffness: 400, type: "tween"}, x: "0px", y: "0px"}}, routes: {a3EjbKsJV: {augiA20Il: effect1}, BOBuugGJo: {augiA20Il: effect1}, fk4swg0jO: {augiA20Il: effect}, iWaxsS9CE: {augiA20Il: effect1}, M2lmZa5X9: {augiA20Il: effect1}, Mly42CMEw: {augiA20Il: effect1}, oS4CGRLUS: {augiA20Il: effect1}, vUZFC1GLi: {augiA20Il: effect1}}}
+            })
+
+            // We don't want the initial render to immediately have to suspend.
+            await rootPreload
+            return page
+        }
+
+        const isBrowser = typeof document !== "undefined"
+        if (isBrowser) {
+            window.__framer_importFromPackage = (packageAndFilename, exportIdentifier) => () => {
+                return React.createElement(Framer.ErrorPlaceholder, { error: 'Package component not supported: "' + exportIdentifier + '" in "' + packageAndFilename + '"' })
+            }
+
+            // A lot of libraries assume process.env.NODE_ENV is present in runtime/buildtime, so we are polyfilling it
+            window.process = {
+                ...window.process,
+                env: {
+                    ...(window.process ? window.process.env: undefined),
+                    NODE_ENV: "production"
+                }
+            }
+
+            window.__framer_events = window.__framer_events || []
+
+            // Fallback support for stack gaps
+            Framer.installFlexboxGapWorkaroundIfNeeded()
+
+            const container = document.getElementById("main")
+            // We know that #main is parsed before this script, so we don't need to wait for DOMContentLoaded or similar events.
+            if ("framerHydrateV2" in container.dataset) main(true, container)
+            else main(false, container)
+        }
+
+        function track() {
+            if (!isBrowser) return
+            window.__framer_events.push(arguments)
+        }
+
+        async function main(shouldHydrate, container) {
+            function handleError(error, errorInfo, recoverable = true) {
+                if (error.caught || window.__framer_hadFatalError) return // we already logged it
+
+                const componentStack = errorInfo?.componentStack
+                if (recoverable) {
+                    console.warn("Recoverable error has happened. Please check any custom code or code overrides to fix server/client mismatches:\n", error, componentStack)
+                    // we only want to collect 1%, because this can be quite noisy (floods the data pipeline)
+                    if (Math.random() > 0.01) return
+                } else {
+                    console.error("Fatal crash has happened. If you are the author of this website, please report this issue to the Framer team via https://www.framer.community/:\n", error, componentStack)
+                }
+                track(recoverable ? "published_site_load_recoverable_error" : "published_site_load_error", {
+                    message: String(error),
+                    componentStack, // componentStack is more useful
+                    stack: componentStack ? undefined : error instanceof Error && typeof error.stack === "string" ? error.stack : null,
+                })
+            }
+
+            try {
+                let routeId, localeId, pathVariables, breakpoints
+                if (shouldHydrate) {
+                    const routeData = JSON.parse(container.dataset["framerHydrateV2"])
+                    routeId = routeData.routeId
+                    localeId = routeData.localeId
+                    pathVariables = routeData.pathVariables
+                    breakpoints = routeData.breakpoints
+
+                    routeId = Framer.patchRoutesForABTesting(routes, routeId) // Prioritize optimized route id to avoid flickering in browsers not supporting the server-timing header (Safari older than 16.4)
+                } else {
+                    Framer.patchRoutesForABTesting(routes, undefined) // This must happen before inferInitialRouteFromPath
+
+                    const routeData = Framer.inferInitialRouteFromPath(routes, decodeURIComponent(location.pathname), true, locales)
+                    routeId = routeData.routeId
+                    localeId = routeData.localeId
+                    pathVariables = routeData.pathVariables
+                }
+
+                const pagePromise = getPageRoot({ routeId, localeId, pathVariables })
+
+                
+if (typeof window !== "undefined") {
+    void (async () => {
+        const route = routes[routeId]
+
+        const defaultLocaleId = "default"
+        const framerLocale = locales.find(({ id }) => !localeId ? id === defaultLocaleId : id === localeId).code
+
+        let collectionItemId = null
+        if (route?.collectionId && collectionUtils) {
+              const utils = await collectionUtils[route.collectionId]?.()
+              const [slug] = Object.values(pathVariables)
+              if (utils && typeof slug === "string") {
+                  collectionItemId = (await utils.getRecordIdBySlug(slug, framerLocale || undefined)) ?? null
+              }
+        }
+
+        const resolvedDateTimeOptions = Intl.DateTimeFormat().resolvedOptions()
+        const timezone = resolvedDateTimeOptions.timeZone
+        const locale = resolvedDateTimeOptions.locale
+
+        // wait for the page to be activated before sending the pageview event
+        // https://developer.chrome.com/docs/web-platform/prerender-pages#impact-on-analytics
+        await new Promise((resolve) => {
+            if (document.prerendering) {
+                document.addEventListener("prerenderingchange", resolve, { once: true })
+            } else {
+                resolve()
+            }
+        })
+
+        window.__framer_events.push([
+            "published_site_pageview",
+            {
+                framerSiteId: framerSiteId ?? null,
+                version: 2,
+                routePath: route?.path || "/",
+                collectionItemId,
+                framerLocale: framerLocale || null,
+                webPageId: route?.abTestingVariantId ?? routeId,
+                abTestId: route?.abTestId,
+                referrer: document.referrer || null,
+                url: window.location.href,
+                hostname: window.location.hostname || null,
+                pathname: window.location.pathname || null,
+                hash: window.location.hash || null,
+                search: window.location.search || null,
+                timezone,
+                locale,
+            },
+            "eager"
+        ])
+
+        // Yield to avoid blocking the main thread with the user code
+        await Framer.yieldToMain({ priority: "background", ensureContinueBeforeUnload: true, continueAfter: "paint" })
+
+        document.dispatchEvent(new CustomEvent("framer:pageview", {
+            detail: { framerLocale: framerLocale || null }
+        }))
+    })()
+}
+
+
+                const page = await pagePromise
+                if (shouldHydrate) {
+                    
+
+                    Framer.withPerformanceMarks("framer-rewrite-breakpoints", () => {
+                        Framer.removeHiddenBreakpointLayersV2(breakpoints)
+                        window.__framer_onRewriteBreakpoints?.(breakpoints)
+                    })
+
+                    
+
+                    const startTransition = React.startTransition
+                    startTransition(() => {
+                        Framer.markHydrationStart()
+                        if (true) Framer.turnOffReactEventHandling()
+                        ReactDOM.hydrateRoot(container, page, { onRecoverableError: handleError })
+                    })
+                } else {
+                    
+                    ReactDOM.createRoot(container, { onRecoverableError: handleError }).render(page)
+                }
+            } catch (error) {
+                handleError(error, undefined, false)
+                throw error
+            }
+        }
+
+        
+
+        
+    
